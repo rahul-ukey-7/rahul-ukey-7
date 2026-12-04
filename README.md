@@ -267,6 +267,94 @@ https://github.com/rahul-ukey-7/Bank-Management-System
 
 </details>
 
+<details open>
+<summary><h2>웃 Hangman Game</h2></summary>
+
+### 📖 Overview
+
+A fun, interactive, console-based Hangman game built using Python. The player has to guess a randomly selected word one letter at a time while having a limited number of lives.
+
+<div align="center">
+
+| Feature | Details |
+|---------|---------|
+| **Language** | Python |
+| **Paradigm** | Procedural Programming |
+| **Database** | N/A |
+| **Platform** | Console |
+| **Status** | ✅ Completed |
+| **Difficulty** | Intermediate |
+
+</div>
+
+### ✨ Key Features
+
+-🎯 Random word selection from a predefined word list
+-🔤 Interactive letter-guessing gameplay
+-❤️ Limited lives system (6 attempts)
+-📊 Real-time display of correctly guessed letters
+-⚠️ Detection of previously guessed letters
+-🎨 ASCII-based Hangman visual stages
+-🏆 Automatic win/lose detection
+-📢 Displays the correct word when the player loses
+
+### 🛠️ Technologies Used
+
+```text
+Python
+Random Module
+Loops & Conditional Statements
+Lists
+String Manipulation
+Modular Programming
+```
+
+📂 Project Structure
+
+Hangman-Game/
+│
+├── main.py
+├── hangman_art.py
+├── hangman_words.py
+└── README.md
+
+🚀 How to Run
+
+1.Clone the repository:
+git clone <your-repository-link>
+
+2.Navigate to the project directory:
+cd Hangman-Game
+
+3.Run the Python file:
+python main.py
+
+🎮 How to Play
+
+1.Run the program to start the game.
+2.A random word will be selected.
+3.Enter one letter at a time to guess the word.
+4.Correct guesses reveal the corresponding letters.
+5.Incorrect guesses reduce your remaining lives.
+6.You win if you guess the complete word before running out of lives.
+7.You lose if all 6 lives are exhausted.
+
+### 📈 Learning Outcomes
+
+- Object-Oriented Programming
+- File Handling
+- Data Management
+- Modular Programming
+- Software Design Principles
+
+### 🔗 Repository
+
+```text
+https://github.com/rahul-ukey-7/Hangman
+```
+
+</details>
+
 ---
 
 <details>
