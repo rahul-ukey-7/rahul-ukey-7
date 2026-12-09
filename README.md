@@ -357,6 +357,115 @@ https://github.com/rahul-ukey-7/Hangman
 
 ---
 
+<details open>
+<summary><h2>🃏 Blackjack</h2></summary>
+
+### 📖 Overview
+
+A console-based Blackjack game built using Python. Play against the computer (dealer), draw cards, manage your score, and try to get as close to 21 as possible without going over.
+
+<div align="center">
+
+| Feature | Details |
+|---------|---------|
+| **Language** | Python |
+| **Paradigm** | Procedural Programming |
+| **Database** | N/A |
+| **Platform** | Console |
+| **Status** | ✅ Completed |
+| **Difficulty** | Intermediate |
+
+</div>
+
+### ✨ Key Features
+
+-🃏 Random card distribution using Python's Random module
+-🎮 Interactive gameplay against the computer
+-➕ Hit or Stand options for the player
+-🧠 Automatic dealer strategy (draws cards until reaching 17 or higher)
+-🅰️ Dynamic Ace handling (11 or 1 depending on the hand's score)
+-💥 Automatic bust detection when the score exceeds 21
+-🏆 Winner, loser, and draw detection
+-🔄 Replay option to start a new game
+-🎯 Automatic handling of Blackjack (21 with the initial two cards)
+
+### 🛠️ Technologies Used
+
+```text
+Python
+Random Module
+Functions
+Lists
+Loops & Conditional Statements
+String Manipulation
+Modular Programming
+```
+
+📂 Project Structure
+
+Blackjack-Game/
+│
+├── main.py
+├── art.py
+└── README.md
+
+🚀 How to Run
+
+1.Clone the repository:
+git clone <your-repository-link>
+
+2.Navigate to the project directory:
+cd Blackjack-Game
+
+3.Run the Python file:
+python main.py
+
+🎮 How to Play
+
+1.Run the program to start the game.
+2.The player and computer are each dealt two cards.
+3.The computer reveals only its first card initially.
+4.Choose whether to:
+        Hit (y): Draw another card.
+        Stand (n): Keep your current hand.
+5.Try to get a score as close to 21 as possible without exceeding it.
+6.If your score exceeds 21, you lose (Bust).
+7.Once you stand, the dealer draws cards until reaching a score of at least 17.
+8.The final scores are compared to determine the winner.
+9.Choose whether to play again.
+
+📜 Game Rules
+
+-The target score is 21.
+-Number cards retain their face value.
+-Face cards (Jack, Queen, King) have a value of 10.
+-An Ace can count as either 11 or 1.
+-If the player's score exceeds 21, the player busts.
+-The dealer must draw cards while their score is below 17.
+-The higher score wins, provided it does not exceed 21.
+-Equal scores result in a draw.
+
+### 📈 Learning Outcomes
+
+-Understanding Python functions and modular programming
+-Working with lists and random selection
+-Implementing loops and conditional statements
+-Using functions to organize program logic
+-Handling special cases using conditional logic
+-Understanding game flow and state management
+-Implementing decision-making algorithms
+-Managing multiple game rounds using loops
+
+### 🔗 Repository
+
+```text
+https://github.com/rahul-ukey-7/Blackjack
+```
+
+</details>
+
+---
+
 <details>
 <summary><h2>🎲 Random Number Guessing Game</h2></summary>
 
