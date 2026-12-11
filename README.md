@@ -466,6 +466,101 @@ https://github.com/rahul-ukey-7/Blackjack
 
 ---
 
+<details open>
+<summary><h2>📈 Higher or Lower | Instagram Followers Game</h2></summary>
+
+### 📖 Overview
+
+A fun, interactive, console-based guessing game built using Python. Test your knowledge of social media popularity by guessing which celebrity, brand, or personality has more Instagram followers.
+
+<div align="center">
+
+| Feature | Details |
+|---------|---------|
+| **Language** | Python |
+| **Paradigm** | Procedural Programming |
+| **Database** | N/A |
+| **Platform** | Console |
+| **Status** | ✅ Completed |
+| **Difficulty** | Intermediate |
+
+</div>
+
+### ✨ Key Features
+
+-📸 Random selection of personalities and brands
+-📊 Instagram follower count comparison
+-🎮 Interactive Higher or Lower guessing gameplay
+-🔄 Continuous rounds with updated comparisons
+-🏆 Score tracking for consecutive correct guesses
+-❌ Automatic game-over detection on incorrect guesses
+-🎯 Dynamic selection of new accounts for each round
+-🎨 ASCII-based game logo and visual interface
+
+### 🛠️ Technologies Used
+
+```text
+Python
+Random Module
+Functions
+Lists & Dictionaries
+Loops & Conditional Statements
+String Manipulation
+Modular Programming
+```
+
+📂 Project Structure
+
+Higher-or-Lower/
+│
+├── main.py
+├── game_data.py
+├── art.py
+└── README.md
+
+🚀 How to Run
+
+1.Clone the repository:
+git clone <your-repository-link>
+
+2.Navigate to the project directory:
+cd Higher_or_Lower
+
+3.Run the Python file:
+python main.py
+
+🎮 How to Play
+
+1.Run the program to start the game.
+2.Two personalities, celebrities, or brands are displayed.
+3.Compare their Instagram follower counts.
+4.Guess whether option A or option B has more followers.
+5.If your guess is correct, your score increases.
+6.The winner becomes the next comparison against a new account.
+7.Continue guessing correctly to build your high score.
+8.One incorrect guess ends the game.
+
+### 📈 Learning Outcomes
+
+-Understanding Python functions and modular programming
+-Working with lists and dictionaries
+-Using random selection to create dynamic gameplay
+-Implementing loops and conditional statements
+-Managing game states and score tracking
+-Passing data between functions
+-Developing comparison-based game logic
+-Organizing code across multiple Python modules
+
+### 🔗 Repository
+
+```text
+https://github.com/rahul-ukey-7/Higher_or_Lower
+```
+
+</details>
+
+---
+
 <details>
 <summary><h2>🎲 Random Number Guessing Game</h2></summary>
 
