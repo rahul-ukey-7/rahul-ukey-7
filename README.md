@@ -267,6 +267,8 @@ https://github.com/rahul-ukey-7/Bank-Management-System
 
 </details>
 
+---
+
 <details open>
 <summary><h2>웃 Hangman Game</h2></summary>
 
@@ -351,6 +353,104 @@ python main.py
 
 ```text
 https://github.com/rahul-ukey-7/Hangman
+```
+
+</details>
+
+---
+
+<details open>
+<summary><h2>🐍 Snake Game</h2></summary>
+
+### 📖 Overview
+
+A classic Snake Game built using Python and the Turtle graphics library. Control the snake, collect food, grow longer, and avoid colliding with the walls or your own body. Try to achieve the highest score possible!
+
+<div align="center">
+
+| Feature | Details |
+|---------|---------|
+| **Language** | Python |
+| **Paradigm** | Object-Oriented Programming |
+| **Database** | N/A |
+| **Platform** | Desktop (Turtle Graphics)|
+| **Status** | ✅ Completed |
+| **Difficulty** | Intermediate |
+
+</div>
+
+### ✨ Key Features
+
+-🐍 Snake movement using keyboard controls
+-🍎 Random food generation
+-📈 Score tracking system
+-🏆 High score tracking
+-📏 Snake grows longer after eating food
+-💥 Collision detection with walls
+-⚠️ Collision detection with the snake's own body
+-🔄 Automatic game reset after collision
+-🎮 Interactive graphical gameplay
+
+### 🛠️ Technologies Used
+
+```text
+Python
+Turtle Graphics
+Object-Oriented Programming
+Classes & Objects
+Functions
+Loops & Conditional Statements
+Keyboard Event Handling
+File Handling
+```
+
+📂 Project Structure
+
+Snake-Game/
+│
+├── main.py
+├── snake.py
+├── food.py
+├── scoreboard.py
+└── README.md
+
+🚀 How to Run
+
+1.Clone the repository:
+git clone <your-repository-link>
+
+2.Navigate to the project directory:
+cd Snake-Game
+
+3.Run the Python file:
+python main.py
+
+🎮 How to Play
+
+1.Run the program to start the game.
+2.Control the snake using the arrow keys.
+3.Guide the snake towards the food.
+4.Every time the snake eats food, it grows longer and your score increases.
+5.Avoid hitting the walls.
+6.Avoid colliding with your own body.
+7.Try to achieve the highest possible score!
+
+### 📈 Learning Outcomes
+
+-Understanding Object-Oriented Programming
+-Creating and working with classes and objects
+-Implementing inheritance and modular code organization
+-Working with Python's Turtle graphics library
+-Handling keyboard events and user input
+-Implementing collision detection
+-Managing game states and score tracking
+-Using file handling to store and retrieve high scores
+-Developing interactive graphical applications
+
+### 🔗 Repository
+
+```text
+https://github.com/rahul-ukey-7/Snake-game
 ```
 
 </details>
