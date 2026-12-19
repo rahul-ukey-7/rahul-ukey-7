@@ -291,14 +291,14 @@ A fun, interactive, console-based Hangman game built using Python. The player ha
 
 ### ✨ Key Features
 
--🎯 Random word selection from a predefined word list
--🔤 Interactive letter-guessing gameplay
--❤️ Limited lives system (6 attempts)
--📊 Real-time display of correctly guessed letters
--⚠️ Detection of previously guessed letters
--🎨 ASCII-based Hangman visual stages
--🏆 Automatic win/lose detection
--📢 Displays the correct word when the player loses
+- 🎯 Random word selection from a predefined word list
+- 🔤 Interactive letter-guessing gameplay
+- ❤️ Limited lives system (6 attempts)
+- 📊 Real-time display of correctly guessed letters
+- ⚠️ Detection of previously guessed letters
+- 🎨 ASCII-based Hangman visual stages
+- 🏆 Automatic win/lose detection
+- 📢 Displays the correct word when the player loses
 
 ### 🛠️ Technologies Used
 
@@ -381,15 +381,15 @@ A classic Snake Game built using Python and the Turtle graphics library. Control
 
 ### ✨ Key Features
 
--🐍 Snake movement using keyboard controls
--🍎 Random food generation
--📈 Score tracking system
--🏆 High score tracking
--📏 Snake grows longer after eating food
--💥 Collision detection with walls
--⚠️ Collision detection with the snake's own body
--🔄 Automatic game reset after collision
--🎮 Interactive graphical gameplay
+- 🐍 Snake movement using keyboard controls
+- 🍎 Random food generation
+- 📈 Score tracking system
+- 🏆 High score tracking
+- 📏 Snake grows longer after eating food
+- 💥 Collision detection with walls
+- ⚠️ Collision detection with the snake's own body
+- 🔄 Automatic game reset after collision
+- 🎮 Interactive graphical gameplay
 
 ### 🛠️ Technologies Used
 
@@ -479,15 +479,15 @@ A console-based Blackjack game built using Python. Play against the computer (de
 
 ### ✨ Key Features
 
--🃏 Random card distribution using Python's Random module
--🎮 Interactive gameplay against the computer
--➕ Hit or Stand options for the player
--🧠 Automatic dealer strategy (draws cards until reaching 17 or higher)
--🅰️ Dynamic Ace handling (11 or 1 depending on the hand's score)
--💥 Automatic bust detection when the score exceeds 21
--🏆 Winner, loser, and draw detection
--🔄 Replay option to start a new game
--🎯 Automatic handling of Blackjack (21 with the initial two cards)
+- 🃏 Random card distribution using Python's Random module
+- 🎮 Interactive gameplay against the computer
+- ➕ Hit or Stand options for the player
+- 🧠 Automatic dealer strategy (draws cards until reaching 17 or higher)
+- 🅰️ Dynamic Ace handling (11 or 1 depending on the hand's score)
+- 💥 Automatic bust detection when the score exceeds 21
+- 🏆 Winner, loser, and draw detection
+- 🔄 Replay option to start a new game
+- 🎯 Automatic handling of Blackjack (21 with the initial two cards)
 
 ### 🛠️ Technologies Used
 
@@ -588,14 +588,14 @@ A fun, interactive, console-based guessing game built using Python. Test your kn
 
 ### ✨ Key Features
 
--📸 Random selection of personalities and brands
--📊 Instagram follower count comparison
--🎮 Interactive Higher or Lower guessing gameplay
--🔄 Continuous rounds with updated comparisons
--🏆 Score tracking for consecutive correct guesses
--❌ Automatic game-over detection on incorrect guesses
--🎯 Dynamic selection of new accounts for each round
--🎨 ASCII-based game logo and visual interface
+- 📸 Random selection of personalities and brands
+- 📊 Instagram follower count comparison
+- 🎮 Interactive Higher or Lower guessing gameplay
+- 🔄 Continuous rounds with updated comparisons
+- 🏆 Score tracking for consecutive correct guesses
+- ❌ Automatic game-over detection on incorrect guesses
+- 🎯 Dynamic selection of new accounts for each round
+- 🎨 ASCII-based game logo and visual interface
 
 ### 🛠️ Technologies Used
 
