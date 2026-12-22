@@ -416,14 +416,14 @@ Snake-Game/
 
 🚀 How to Run
 
-1.Clone the repository:
-git clone <your-repository-link>
+1. Clone the repository:
+- git clone <your-repository-link>
 
-2.Navigate to the project directory:
-cd Snake-Game
+2. Navigate to the project directory:
+- cd Snake-Game
 
-3.Run the Python file:
-python main.py
+3. Run the Python file:
+- python main.py
 
 🎮 How to Play
 
@@ -514,27 +514,27 @@ Pong-Game/
 
 🚀 How to Run
 
-1.Clone the repository:
-git clone <your-repository-link>
+1. Clone the repository:
+- git clone <your-repository-link>
 
-2.Navigate to the project directory:
-cd Pong-Game
+2. Navigate to the project directory:
+- cd Pong-Game
 
-3.Run the Python file:
-python main.py
+3. Run the Python file:
+- python main.py
 
 🎮 How to Play
 
-1.Run the program to start the game.
-2.Player 1 controls the left paddle:
+1. Run the program to start the game.
+2. Player 1 controls the left paddle:
 - W: Move Up
 - S: Move Down
-3.Player 2 controls the right paddle:
+3. Player 2 controls the right paddle:
 - Up Arrow: Move Up
 - Down Arrow: Move Down
-4.Hit the ball with your paddle to prevent your opponent from scoring.
-5.Score a point whenever your opponent misses the ball.
-6.The first player to reach the target score wins!
+4. Hit the ball with your paddle to prevent your opponent from scoring.
+5. Score a point whenever your opponent misses the ball.
+6. The first player to reach the target score wins!
 
 ### 📈 Learning Outcomes
 
@@ -612,50 +612,50 @@ Blackjack-Game/
 
 🚀 How to Run
 
-1.Clone the repository:
-git clone <your-repository-link>
+1. Clone the repository:
+- git clone <your-repository-link>
 
-2.Navigate to the project directory:
-cd Blackjack-Game
+2. Navigate to the project directory:
+- cd Blackjack-Game
 
-3.Run the Python file:
-python main.py
+3. Run the Python file:
+- python main.py
 
 🎮 How to Play
 
-1.Run the program to start the game.
-2.The player and computer are each dealt two cards.
-3.The computer reveals only its first card initially.
-4.Choose whether to:
-        Hit (y): Draw another card.
-        Stand (n): Keep your current hand.
-5.Try to get a score as close to 21 as possible without exceeding it.
-6.If your score exceeds 21, you lose (Bust).
-7.Once you stand, the dealer draws cards until reaching a score of at least 17.
-8.The final scores are compared to determine the winner.
-9.Choose whether to play again.
+1. Run the program to start the game.
+2. The player and computer are each dealt two cards.
+3. The computer reveals only its first card initially.
+4. Choose whether to:
+- Hit (y): Draw another card.
+- Stand (n): Keep your current hand.
+5. Try to get a score as close to 21 as possible without exceeding it.
+6. If your score exceeds 21, you lose (Bust).
+7. Once you stand, the dealer draws cards until reaching a score of at least 17.
+8. The final scores are compared to determine the winner.
+9. Choose whether to play again.
 
 📜 Game Rules
 
--The target score is 21.
--Number cards retain their face value.
--Face cards (Jack, Queen, King) have a value of 10.
--An Ace can count as either 11 or 1.
--If the player's score exceeds 21, the player busts.
--The dealer must draw cards while their score is below 17.
--The higher score wins, provided it does not exceed 21.
--Equal scores result in a draw.
+- The target score is 21.
+- Number cards retain their face value.
+- Face cards (Jack, Queen, King) have a value of 10.
+- An Ace can count as either 11 or 1.
+- If the player's score exceeds 21, the player busts.
+- The dealer must draw cards while their score is below 17.
+- The higher score wins, provided it does not exceed 21.
+- Equal scores result in a draw.
 
 ### 📈 Learning Outcomes
 
--Understanding Python functions and modular programming
--Working with lists and random selection
--Implementing loops and conditional statements
--Using functions to organize program logic
--Handling special cases using conditional logic
--Understanding game flow and state management
--Implementing decision-making algorithms
--Managing multiple game rounds using loops
+- Understanding Python functions and modular programming
+- Working with lists and random selection
+- Implementing loops and conditional statements
+- Using functions to organize program logic
+- Handling special cases using conditional logic
+- Understanding game flow and state management
+- Implementing decision-making algorithms
+- Managing multiple game rounds using loops
 
 ### 🔗 Repository
 
@@ -721,36 +721,36 @@ Higher-or-Lower/
 
 🚀 How to Run
 
-1.Clone the repository:
-git clone <your-repository-link>
+1. Clone the repository:
+- git clone <your-repository-link>
 
-2.Navigate to the project directory:
-cd Higher_or_Lower
+2. Navigate to the project directory:
+- cd Higher_or_Lower
 
-3.Run the Python file:
-python main.py
+3. Run the Python file:
+- python main.py
 
 🎮 How to Play
 
-1.Run the program to start the game.
-2.Two personalities, celebrities, or brands are displayed.
-3.Compare their Instagram follower counts.
-4.Guess whether option A or option B has more followers.
-5.If your guess is correct, your score increases.
-6.The winner becomes the next comparison against a new account.
-7.Continue guessing correctly to build your high score.
-8.One incorrect guess ends the game.
+1. Run the program to start the game.
+2. Two personalities, celebrities, or brands are displayed.
+3. Compare their Instagram follower counts.
+4. Guess whether option A or option B has more followers.
+5. If your guess is correct, your score increases.
+6. The winner becomes the next comparison against a new account.
+7. Continue guessing correctly to build your high score.
+8. One incorrect guess ends the game.
 
 ### 📈 Learning Outcomes
 
--Understanding Python functions and modular programming
--Working with lists and dictionaries
--Using random selection to create dynamic gameplay
--Implementing loops and conditional statements
--Managing game states and score tracking
--Passing data between functions
--Developing comparison-based game logic
--Organizing code across multiple Python modules
+- Understanding Python functions and modular programming
+- Working with lists and dictionaries
+- Using random selection to create dynamic gameplay
+- Implementing loops and conditional statements
+- Managing game states and score tracking
+- Passing data between functions
+- Developing comparison-based game logic
+- Organizing code across multiple Python modules
 
 ### 🔗 Repository
 
