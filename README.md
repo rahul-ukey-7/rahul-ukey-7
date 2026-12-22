@@ -333,13 +333,13 @@ python main.py
 
 🎮 How to Play
 
-1.Run the program to start the game.
-2.A random word will be selected.
-3.Enter one letter at a time to guess the word.
-4.Correct guesses reveal the corresponding letters.
-5.Incorrect guesses reduce your remaining lives.
-6.You win if you guess the complete word before running out of lives.
-7.You lose if all 6 lives are exhausted.
+1. Run the program to start the game.
+2. A random word will be selected.
+3. Enter one letter at a time to guess the word.
+4. Correct guesses reveal the corresponding letters.
+5. Incorrect guesses reduce your remaining lives.
+6. You win if you guess the complete word before running out of lives.
+7. You lose if all 6 lives are exhausted.
 
 ### 📈 Learning Outcomes
 
@@ -427,25 +427,25 @@ python main.py
 
 🎮 How to Play
 
-1.Run the program to start the game.
-2.Control the snake using the arrow keys.
-3.Guide the snake towards the food.
-4.Every time the snake eats food, it grows longer and your score increases.
-5.Avoid hitting the walls.
-6.Avoid colliding with your own body.
-7.Try to achieve the highest possible score!
+1. Run the program to start the game.
+2. Control the snake using the arrow keys.
+3. Guide the snake towards the food.
+4. Every time the snake eats food, it grows longer and your score increases.
+5. Avoid hitting the walls.
+6. Avoid colliding with your own body.
+7. Try to achieve the highest possible score!
 
 ### 📈 Learning Outcomes
 
--Understanding Object-Oriented Programming
--Creating and working with classes and objects
--Implementing inheritance and modular code organization
--Working with Python's Turtle graphics library
--Handling keyboard events and user input
--Implementing collision detection
--Managing game states and score tracking
--Using file handling to store and retrieve high scores
--Developing interactive graphical applications
+- Understanding Object-Oriented Programming
+- Creating and working with classes and objects
+- Implementing inheritance and modular code organization
+- Working with Python's Turtle graphics library
+- Handling keyboard events and user input
+- Implementing collision detection
+- Managing game states and score tracking
+- Using file handling to store and retrieve high scores
+- Developing interactive graphical applications
 
 ### 🔗 Repository
 
