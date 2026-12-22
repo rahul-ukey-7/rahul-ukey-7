@@ -458,6 +458,107 @@ https://github.com/rahul-ukey-7/Snake-game
 ---
 
 <details open>
+<summary><h2>🏓 Pong Game</h2></summary>
+
+### 📖 Overview
+
+A classic two-player Pong Game built using Python and the Turtle graphics library. Control your paddle, hit the ball, and compete against your opponent to score points. The first player to reach the winning score wins the game!
+
+<div align="center">
+
+| Feature | Details |
+|---------|---------|
+| **Language** | Python |
+| **Paradigm** | Object-Oriented Programming |
+| **Database** | N/A |
+| **Platform** | Desktop (Turtle Graphics)|
+| **Status** | ✅ Completed |
+| **Difficulty** | Intermediate |
+
+</div>
+
+### ✨ Key Features
+
+- 🏓 Two-player paddle-based gameplay
+- 🎮 Keyboard controls for both players
+- ⚽ Ball movement and bouncing mechanics
+- 🧱 Paddle collision detection
+- ↔️ Wall collision detection
+- 📊 Real-time score tracking
+- 🔄 Ball reset after each poin
+- 🏆 Win detection based on the target score
+- ⚡ Increasing game difficulty through ball speed
+
+### 🛠️ Technologies Used
+
+```text
+Python
+Turtle Graphics
+Object-Oriented Programming
+Classes & Objects
+Functions
+Loops & Conditional Statements
+Keyboard Event Handling
+Collision Detection
+```
+
+📂 Project Structure
+
+Pong-Game/
+│
+├── main.py
+├── paddle.py
+├── ball.py
+├── scoreboard.py
+└── README.md
+
+🚀 How to Run
+
+1.Clone the repository:
+git clone <your-repository-link>
+
+2.Navigate to the project directory:
+cd Pong-Game
+
+3.Run the Python file:
+python main.py
+
+🎮 How to Play
+
+1.Run the program to start the game.
+2.Player 1 controls the left paddle:
+- W: Move Up
+- S: Move Down
+3.Player 2 controls the right paddle:
+- Up Arrow: Move Up
+- Down Arrow: Move Down
+4.Hit the ball with your paddle to prevent your opponent from scoring.
+5.Score a point whenever your opponent misses the ball.
+6.The first player to reach the target score wins!
+
+### 📈 Learning Outcomes
+
+-Understanding Object-Oriented Programming
+- Creating and working with classes and objects
+- Implementing inheritance and modular code organization
+- Working with Python's Turtle graphics library
+- Handling keyboard events and user input
+- Implementing ball movement and collision detection
+- Managing game states and score tracking
+- Using conditional statements for game logic
+- Developing interactive graphical applications
+
+### 🔗 Repository
+
+```text
+https://github.com/rahul-ukey-7/Snake-game
+```
+
+</details>
+
+---
+
+<details open>
 <summary><h2>🃏 Blackjack</h2></summary>
 
 ### 📖 Overview
