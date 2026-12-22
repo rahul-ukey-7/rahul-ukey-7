@@ -322,14 +322,14 @@ Hangman-Game/
 
 🚀 How to Run
 
-1.Clone the repository:
-git clone <your-repository-link>
+1. Clone the repository:
+- git clone <your-repository-link>
 
-2.Navigate to the project directory:
-cd Hangman-Game
+2. Navigate to the project directory:
+- cd Hangman-Game
 
-3.Run the Python file:
-python main.py
+3. Run the Python file:
+- python main.py
 
 🎮 How to Play
 
