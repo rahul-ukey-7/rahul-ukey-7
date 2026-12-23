@@ -538,7 +538,7 @@ Pong-Game/
 
 ### 📈 Learning Outcomes
 
--Understanding Object-Oriented Programming
+- Understanding Object-Oriented Programming
 - Creating and working with classes and objects
 - Implementing inheritance and modular code organization
 - Working with Python's Turtle graphics library
@@ -557,6 +557,111 @@ https://github.com/rahul-ukey-7/Snake-game
 </details>
 
 ---
+
+<details open>
+<summary><h2>🐢 Turtle Crossing Game</h2></summary>
+
+### 📖 Overview
+
+A fun, interactive Turtle Crossing Game built using Python and the Turtle graphics library. Help the turtle cross a busy road while avoiding moving cars. Reach the other side safely to advance to the next level, but be careful as the cars get faster with each level!
+
+<div align="center">
+
+| Feature | Details |
+|---------|---------|
+| **Language** | Python |
+| **Paradigm** | Object-Oriented Programming |
+| **Database** | N/A |
+| **Platform** | Desktop (Turtle Graphics)|
+| **Status** | ✅ Completed |
+| **Difficulty** | Intermediate |
+
+</div>
+
+### ✨ Key Features
+
+- 🐢 Player-controlled turtle movement
+- 🚗 Randomly generated moving cars
+- 🎮 Keyboard-based player controls
+- 💥 Collision detection between the turtle and cars
+- 🏁 Level progression after successfully crossing the road
+- ⚡ Increasing car speed with each level
+- 📊 Real-time level tracking
+- 🏆 Game-over detection
+- 🔄 Continuous gameplay with increasing difficulty
+
+### 🛠️ Technologies Used
+
+```text
+Python
+Turtle Graphics
+Object-Oriented Programming
+Classes & Objects
+Functions
+Lists
+Random Module
+Loops & Conditional Statements
+Keyboard Event Handling
+Collision Detection
+```
+
+📂 Project Structure
+
+Turtle-Crossing-Game/
+│
+├── main.py
+├── player.py
+├── car_manager.py
+├── scoreboard.py
+└── README.md
+
+🚀 How to Run
+
+1. Clone the repository:
+- git clone <your-repository-link>
+
+2. Navigate to the project directory:
+- cd Turtle-Crossing-Game
+
+3. Run the Python file:
+- python main.py
+
+🎮 How to Play
+
+1. Run the program to start the game.
+2. Control the turtle using the Up Arrow key.
+3. Move the turtle forward to cross the road.
+4. Avoid colliding with the moving cars.
+5. Successfully reach the other side to advance to the next level.
+6. Each new level increases the speed of the cars.
+7. The game ends if the turtle collides with a car.
+8. Try to reach the highest level possible!
+
+
+### 📈 Learning Outcomes
+
+- Understanding Object-Oriented Programming
+- Creating and working with classes and objects
+- Implementing inheritance and modular code organization
+- Working with Python's Turtle graphics library
+- Handling keyboard events and user input
+- Using lists to manage multiple objects
+- Generating random objects using the Random module
+- Implementing collision detection
+- Managing game states and score tracking
+- Managing game levels and difficulty progression
+- Developing interactive graphical applications
+
+### 🔗 Repository
+
+```text
+https://github.com/rahul-ukey-7/Turtle-Crossing-Game
+```
+
+</details>
+
+---
+
 
 <details open>
 <summary><h2>🃏 Blackjack</h2></summary>
