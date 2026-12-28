@@ -773,6 +773,100 @@ https://github.com/rahul-ukey-7/Blackjack
 ---
 
 <details open>
+<summary><h2>🍅 Pomodoro Timer</h2></summary>
+
+### 📖 Overview
+
+A simple and interactive Pomodoro Timer built using Python and the Tkinter GUI library. The application helps improve productivity and time management by dividing work into focused sessions followed by short and long breaks.
+
+<div align="center">
+
+| Feature | Details |
+|---------|---------|
+| **Language** | Python |
+| **Paradigm** | Procedural Programming |
+| **Database** | N/A |
+| **Platform** | Desktop(Tkinter GUI) |
+| **Status** | ✅ Completed |
+| **Difficulty** | Intermediate |
+
+</div>
+
+### ✨ Key Features
+
+- ⏱️ Automated work and break sessions
+- 🍅 25-minute work sessions
+- ☕ 5-minute short breaks
+- 🧠 🌴 20-minute long breaks after multiple work sessions
+- 🔄 Automatic switching between work and break sessions
+- 📊 Visual tracking of completed work sessions
+- ✅ Checkmarks for completed work sessions
+- 🎨 Simple and user-friendly graphical interface
+- 🔔 Timer countdown with automatic session transitions
+
+### 🛠️ Technologies Used
+
+```text
+Python
+Tkinter
+GUI Development
+Functions
+Loops & Conditional Statements
+Time Management Logic
+String Formatting
+```
+
+📂 Project Structure
+
+Pomodoro-Timer/
+│
+├── main.py
+├── tomato.png
+└── README.md
+
+🚀 How to Run
+
+1. Clone the repository:
+- git clone <your-repository-link>
+
+2. Navigate to the project directory:
+- cd Pomodoro
+
+3. Run the Python file:
+- python main.py
+
+🎮 How to Use
+
+1. Run the application to open the Pomodoro Timer.
+2. Click the Start button to begin a work session.
+3. Focus on your task during the 25-minute work session.
+4. Once the work session finishes, take a 5-minute short break.
+5. After completing four work sessions, enjoy a 20-minute long break.
+6. The timer automatically switches between work and break sessions.
+7. Use the Reset button to restart the timer and clear the session progress.
+
+### 📈 Learning Outcomes
+
+- Understanding Python GUI development using Tkinter
+- Working with functions and conditional statements
+- Implementing countdown timer logic
+- Using Tkinter's after() method for scheduled execution
+- Updating GUI elements dynamically
+- Managing application states
+- Implementing time-based logic
+- Developing interactive desktop applications
+
+### 🔗 Repository
+
+```text
+https://github.com/rahul-ukey-7/Pomodoro
+```
+
+</details>
+
+---
+
+<details open>
 <summary><h2>📈 Higher or Lower | Instagram Followers Game</h2></summary>
 
 ### 📖 Overview
